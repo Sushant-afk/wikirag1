@@ -1,0 +1,97 @@
+{
+  "text": "Cristiano Ronaldo dos Santos Aveiro [C] (born 5 February 1985) is a Portuguese professional footballer who plays as a forward for and captains the Saudi Pro League club Al-Nassr. He represented the Portugal national team for 23 years, which he also captained for 19 years. Nicknamed CR7, [D] he is widely regarded as one of the greatest footballers in history and the greatest Portuguese football player of all time. [7][8] He has won numerous individual accolades throughout his career, including five Ballons d'Or, a record three UEFA Men's Player of the Year Awards, and four European Golden Shoes. He was named the world's best player five times by FIFA. [E]\nRonaldo is one of the most decorated players in the history of professional football. His 35 trophies include five UEFA Champions Leagues, two UEFA Nations Leagues and the UEFA European Championship. He is the only player to have scored 100 goals with four different clubs and to finish as the top scorer in four domestic leagues. He has made over 1,300 professional career appearances, the most by an outfield player, and has scored over 980 official senior career goals for club and country, making him the top goalscorer in the history of the sport.\nRonaldo began his career with Sporting CP before signing with Manchester United in 2003. He helped the club win three consecutive Premier League titles, the 2007-08 Champions League, and the 2008 FIFA Club World Cup. For his performances in 2007-08, Ronaldo was awarded his first Ballon d'Or at age 23. In 2009, he joined Real Madrid in a deal worth €94 million (£80 million), which was the most expensive transfer in history at the time. He helped Madrid win four Champions Leagues and two La Liga titles, and became the club's all-time top goalscorer. He joined Juventus in 2018 and helped them win two consecutive Serie A titles and the Coppa Italia. He returned briefly to Manchester United before joining Al-Nassr in 2023. He was the Saudi Pro League's top scorer in 2024 and 2025, and led Al-Nassr to the league title in 2026.",
+  "meta": {
+    "schema_name": "docling_core.transforms.chunker.DocMeta",
+    "version": "1.0.0",
+    "doc_items": [
+      {
+        "self_ref": "#/texts/3",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 1,
+            "bbox": {
+              "l": 41.29729219927942,
+              "t": 731.9730723525555,
+              "r": 383.60178942959146,
+              "b": 640.7561552545883,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              662
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/4",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 1,
+            "bbox": {
+              "l": 41.29729219927942,
+              "t": 630.7161308964412,
+              "r": 383.5970207104521,
+              "b": 564.648946083119,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              552
+            ]
+          }
+        ]
+      },
+      {
+        "self_ref": "#/texts/5",
+        "parent": {
+          "cref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "meta": null,
+        "label": "text",
+        "prov": [
+          {
+            "page_no": 1,
+            "bbox": {
+              "l": 41.29729219927942,
+              "t": 554.4351016268175,
+              "r": 383.60185683235653,
+              "b": 454.4652371381071,
+              "coord_origin": "BOTTOMLEFT"
+            },
+            "charspan": [
+              0,
+              832
+            ]
+          }
+        ]
+      }
+    ],
+    "headings": [
+      "Cristiano Ronaldo"
+    ],
+    "captions": null,
+    "origin": {
+      "mimetype": "application/pdf",
+      "binary_hash": 2294888266353536200,
+      "filename": "Cristiano_Ronaldo.pdf",
+      "uri": null
+    }
+  }
+}
