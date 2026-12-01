@@ -3,7 +3,7 @@ from google.genai import types
 from google.genai.errors import APIError
 import time
 from dotenv import load_dotenv
-from vector import QdrantStorage
+from rag.vector import QdrantStorage
 
 load_dotenv()
 

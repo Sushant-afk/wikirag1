@@ -1,6 +1,6 @@
-from bigchunker import parse_chunk
-from vector import QdrantStorage
-from embeddings import embedding_caller, query_gpt
+from rag.bigchunker import parse_chunk
+from rag.vector import QdrantStorage
+from rag.embeddings import embedding_caller, query_gpt
 
 
 PDF_PATH = './input_docs/Cristiano_Ronaldo.pdf'
