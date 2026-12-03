@@ -1,6 +1,6 @@
-from rag.bigchunker import parse_chunk
-from rag.vector import QdrantStorage
-from rag.embeddings import embedding_caller, query_gpt
+from bigchunker import parse_chunk
+from vector import QdrantStorage
+from embeddings import embedding_caller, query_gpt
 
 
 PDF_PATH = './input_docs/Cristiano_Ronaldo.pdf'
@@ -23,7 +23,7 @@ def main():
     # final_response = query_gpt("What is ?", storage)
     # print(final_response)
     
-    pass
+    # pass
     
     
 

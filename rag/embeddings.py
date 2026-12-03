@@ -37,25 +37,25 @@ def create_embeddings(text: list[str], task_type: str, max_retries: int = 5) -> 
         except Exception as e:
             print("Exception Error in create_embeddings: ", e)
 
-def query_gpt(query: str):
+def query_gpt(query: str, klim: int = 5):
     input1 = [query]
     task_type = "RETRIEVAL_QUERY"
 
-    print("inside query_gpt\n")
+    # print("inside query_gpt\n")
     query_vector = create_embeddings(input1, task_type)
     # storage = QdrantStorage(COLLECTION_NAME, EMBEDDING_DIM, VECTOR_URL)
 
-    print("query_vector created\n")
+    # print("query_vector created\n")
 
     storage = QdrantStorage(COLLECTION_NAME, EMBEDDING_DIM, VECTOR_URL)
 
     # Step 2: Retrieve relevant chunks
     retrieved = storage.search(
         query_vector[0],
-        top_k=3
+        top_k=klim
     )
 
-    print("retrieving done\n", retrieved)
+    # print("retrieving done\n", retrieved)
     return retrieved
 
 

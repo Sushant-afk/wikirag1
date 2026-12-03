@@ -34,7 +34,7 @@ class QdrantStorage:
         contexts = []
         sources = set()
 
-        print(results)
+        # print(results)
 
         for point in results.points:
             payload = point.payload or {}
@@ -56,4 +56,29 @@ class QdrantStorage:
             "contexts": contexts,
             "sources": list(sources)
         }
+
+    def check_duplicates(self):
+        offset = None
+        all_chunkids = []
+        # self.client.delete_collection(collection_name=self.collection_name)
+        while True:
+            records, offset = self.client.scroll(
+                collection_name = self.collection_name,
+                limit=100,
+                offset=offset,
+                with_payload=["chunk_index"],
+                with_vectors=False
+            )
+
+            for point in records:
+                index_key = point.payload.get("chunk_index")
+                all_chunkids.append(index_key)  
+
+            if offset is None:
+                break
+        all_chunkids.sort()
+        return all_chunkids
+
+
+
 

@@ -2,6 +2,7 @@ from pydantic import BaseModel, Field
 
 class Question(BaseModel):
     question: str
+    answer: list[int]
 
 class Source(BaseModel):
     pages: list[int] = Field(default_factory=list)

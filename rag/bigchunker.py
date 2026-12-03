@@ -72,7 +72,7 @@ def mega_chunker(doc, chunker):
             "heading": getattr(chunk.meta, "headings", []),
             "filename": filename,
             # "pages": [],
-            "chunk_index": i
+            "chunk_index": i + 1
         })
 
     print("mega_chunker() chunking done ", len(chunked_data), "\n", chunked_data[0], "\n")
